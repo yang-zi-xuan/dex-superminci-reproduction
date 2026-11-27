@@ -1,0 +1,25 @@
+{
+  "official_signature": "a6c40b009d7a23993c3d89330aacf86c87f934bccf8a0c869ea335c224ed5d5a",
+  "local_signature": "a6c40b009d7a23993c3d89330aacf86c87f934bccf8a0c869ea335c224ed5d5a",
+  "frames": 8918,
+  "cumulative_trajectory_end": [
+    970,
+    1737,
+    2791,
+    3983,
+    4943,
+    5916,
+    6932,
+    7928,
+    8918
+  ],
+  "num_trajectories": 9,
+  "source": "pretrained-wuji-v2 TrajectoryGroup, SingleHandTrackingReader and PenMDP.reference_signature",
+  "recipe": {
+    "schema": "wuji_pen_spin_recipe:1",
+    "groups": [
+      "03_continuous_multi_axis"
+    ]
+  },
+  "index_sha256": "2c3e081f62ee8939ad6770000bb32e126d1385400acd30e2b1a5edbb34ec0733"
+}

@@ -1,0 +1,124 @@
+{
+  "v1_tag": "pretrained-wuji-v1",
+  "v1_commit": "1fe2d744892debd05f6eb8034509cb5873f14ff1",
+  "v2_commit": "9d70d45501b82ddf0a2d715c05e1d2f3db271979",
+  "v1_archive_sha256": "b75367b592d12fec591357fd1c0f819b50178bc3e7e8cc8c79882ae377f954c6",
+  "v1_checkpoint_sha256": "1a057c321872e6c73b62a92ee62f6f5d2c447fa2b7685d89e1129c348be61fdc",
+  "tag_locks_identical": true,
+  "tag_lock_sha256": "cf077b018fd16480e011df36421099dfdd3fc3d9090d1ab45b0d87608b6d3943",
+  "v1_saved_config": {
+    "seed": 42,
+    "logger": "wandb",
+    "wandb_project": "dex-supermimic",
+    "wandb_entity": "cumulusalpha",
+    "wandb_mode": null,
+    "device": "cuda:0",
+    "num_envs": 1024,
+    "control_hz": 50,
+    "max_iterations": 320000,
+    "buffer_steps": 1000,
+    "warmup_steps": 64,
+    "utd": 0.4,
+    "wm_only_iters": 500,
+    "wm_window": 8,
+    "wm_failure_frac": 0.25,
+    "wm_failure_horizon": 16,
+    "state_scales": [
+      0.003,
+      0.05,
+      0.001,
+      0.005,
+      0.02,
+      0.05
+    ],
+    "state_weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "final_state_weight": 1.0,
+    "contact_weight": 0.1,
+    "diagnostic_batch": 128,
+    "diagnostic_horizons": [
+      1,
+      4,
+      8,
+      16,
+      32
+    ],
+    "actor_validation_horizons": [
+      4
+    ],
+    "diagnostic_seed": 1729,
+    "diagnostic_dataset": null,
+    "model_checkpoint": null,
+    "reset_model_statistics": false,
+    "variant": "fixed",
+    "wm_batches": 10,
+    "wm_batch": 2048,
+    "wm_hidden": [
+      2048,
+      2048,
+      2048
+    ],
+    "pi_batch": 1024,
+    "horizon": 32,
+    "max_horizon": 32,
+    "horizon_ramp_iters": 1000,
+    "critic_epochs": 5,
+    "critic_minibatches": 4,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "lr": 0.0002,
+    "lr_decay_iters": 250000,
+    "lr_final_ratio": 0.03,
+    "action_noise": 0.1,
+    "failure_warmup_iters": 300,
+    "failure_head": true,
+    "failure_clip": 0.1,
+    "amp": true,
+    "compile": true,
+    "compile_policy": true,
+    "compile_policy_dynamic": false,
+    "profile": false,
+    "save_interval": 2000,
+    "log_interval": 50,
+    "holdout_fraction": 0.1,
+    "log_dir": "logs/dex_supermimic",
+    "checkpoint": null
+  },
+  "v1_iteration": 8000,
+  "v1_sim_steps": 20545536,
+  "v1_vs_v2_checkpoint_cfg_differences": {
+    "max_iterations": [
+      320000,
+      8000
+    ],
+    "task": [
+      null,
+      "hand2-reorient"
+    ]
+  },
+  "v1_vs_v2_state_dict_exact": {
+    "actor": true,
+    "wm": true,
+    "fail_head": true,
+    "critic": true
+  },
+  "v1_config_vs_v1_package_default": {
+    "logger": [
+      "tensorboard",
+      "wandb"
+    ]
+  },
+  "v1_fields_missing_from_saved_config": [],
+  "v1_config_extra_fields": [],
+  "v1_checkpoint_keys_added_in_v2": [
+    "asset_note",
+    "asset_source"
+  ],
+  "v1_checkpoint_keys_removed_in_v2": []
+}

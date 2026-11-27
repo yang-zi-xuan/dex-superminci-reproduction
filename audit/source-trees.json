@@ -1,0 +1,14 @@
+{
+  "1fe2d744892debd05f6eb8034509cb5873f14ff1": {
+    "archive": "pretrained-wuji-v1.tar.gz",
+    "expected_commit_tree": "2c6bf855e5956cde8eff11f663b168958498bc30",
+    "verified_archive_tree": "2c6bf855e5956cde8eff11f663b168958498bc30",
+    "extracted_files_identical": true
+  },
+  "9d70d45501b82ddf0a2d715c05e1d2f3db271979": {
+    "archive": "release-source.tar.gz",
+    "expected_commit_tree": "037d9ed352d7503680360f490efad7607d7b44b6",
+    "verified_archive_tree": "037d9ed352d7503680360f490efad7607d7b44b6",
+    "extracted_files_identical": true
+  }
+}

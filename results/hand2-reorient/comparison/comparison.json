@@ -1,0 +1,97 @@
+{
+  "task": "hand2-reorient",
+  "matched_n": 64,
+  "paired_starts_equal": true,
+  "policies": {
+    "official": {
+      "task": "hand2-reorient",
+      "policy": "official",
+      "seed": 20261124,
+      "n": 64,
+      "control_hz": 50,
+      "checkpoint": {
+        "sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497",
+        "iteration": 8000,
+        "format_version": 3,
+        "reference_signature": null,
+        "obs_dim": 207,
+        "normalizer": "RunningNorm"
+      },
+      "mean_steps": 467.390625,
+      "mean_return": 263.2437358709021,
+      "mean_angle_deg": 53.06033235063499,
+      "drop_rate": 0.140625,
+      "end_counts": {
+        "timeout": 55,
+        "drop": 9
+      },
+      "source": "1fe2d744892debd05f6eb8034509cb5873f14ff1",
+      "source_tree_sha256": "8266ecc14478ed43224a6d891820c972aaae01b7c45c4a5fbc4ec06ef7dc2d44",
+      "runtime": {
+        "python": "3.11.15",
+        "torch": "2.10.0+cu128",
+        "cuda": "12.8",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "mujoco": "3.11.0",
+        "mujoco-warp": "3.11.0",
+        "warp-lang": "1.14.0",
+        "mjlab": "1.6.0",
+        "numpy": "2.4.2"
+      },
+      "success_rate": 0.9375,
+      "goals_total": 185,
+      "mean_goals": 2.890625,
+      "threshold_rad": 0.2,
+      "hold_steps": 13
+    },
+    "retrained": {
+      "task": "hand2-reorient",
+      "policy": "retrained",
+      "seed": 20261124,
+      "n": 64,
+      "control_hz": 50,
+      "checkpoint": {
+        "sha256": "3170f1570ed13c72511c0259ba6a20da976b459bbd6439c94712f576bb070347",
+        "iteration": 8000,
+        "format_version": 3,
+        "reference_signature": null,
+        "obs_dim": 207,
+        "normalizer": "RunningNorm"
+      },
+      "mean_steps": 488.296875,
+      "mean_return": 313.585369017836,
+      "mean_angle_deg": 50.164590059384466,
+      "drop_rate": 0.046875,
+      "end_counts": {
+        "timeout": 61,
+        "drop": 3
+      },
+      "source": "1fe2d744892debd05f6eb8034509cb5873f14ff1",
+      "source_tree_sha256": "8266ecc14478ed43224a6d891820c972aaae01b7c45c4a5fbc4ec06ef7dc2d44",
+      "runtime": {
+        "python": "3.11.15",
+        "torch": "2.10.0+cu128",
+        "cuda": "12.8",
+        "gpu": "NVIDIA GeForce RTX 4090",
+        "mujoco": "3.11.0",
+        "mujoco-warp": "3.11.0",
+        "warp-lang": "1.14.0",
+        "mjlab": "1.6.0",
+        "numpy": "2.4.2"
+      },
+      "success_rate": 0.953125,
+      "goals_total": 188,
+      "mean_goals": 2.9375,
+      "threshold_rad": 0.2,
+      "hold_steps": 13
+    }
+  },
+  "successful_cases": {
+    "official": 60,
+    "retrained": 61
+  },
+  "mean_common_prefix_angle_deg": {
+    "official": 53.201523774425404,
+    "retrained": 51.37985586344743
+  }
+}

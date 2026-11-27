@@ -1,0 +1,28 @@
+{
+  "task": "pen",
+  "policy": "initial",
+  "checkpoint": {
+    "sha256": "ae14d12a69310ecddfbdc5d35e8f28c2f9a315275fcd6e8d9a080f29e95cb4b8",
+    "iteration": 0,
+    "reload_equal": true,
+    "initial_batch_action_shape": [
+      64,
+      20
+    ]
+  },
+  "n": 64,
+  "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+  "case_count_by_end": {
+    "drop": 64
+  },
+  "mean_steps": 286.0625,
+  "mean_return": 18.174387503386242,
+  "mean_angle_deg": 62.2025768736994,
+  "drop_rate": 1.0,
+  "control_hz": 50.0,
+  "record_case": 0,
+  "mean_position_cm": 4.757445075116302,
+  "completion_rate": 0.0,
+  "mean_reference_fraction": 0.23892522393725812,
+  "drop_height_m": 0.08
+}

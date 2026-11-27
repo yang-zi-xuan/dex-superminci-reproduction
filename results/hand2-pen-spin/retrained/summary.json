@@ -1,0 +1,40 @@
+{
+  "task": "hand2-pen-spin",
+  "policy": "retrained",
+  "seed": 20261124,
+  "n": 9,
+  "control_hz": 50,
+  "checkpoint": {
+    "sha256": "bdd4656d51d4b70f3d97649a37ca204c21e9d66627bd6d72c31ca885dc63e113",
+    "iteration": 8000,
+    "format_version": 3,
+    "reference_signature": "a6c40b009d7a23993c3d89330aacf86c87f934bccf8a0c869ea335c224ed5d5a",
+    "obs_dim": 155,
+    "normalizer": "RunningNorm"
+  },
+  "mean_steps": 1039.888888888889,
+  "mean_return": 191.78436325345604,
+  "mean_angle_deg": 10.580543394934132,
+  "drop_rate": 0.1111111111111111,
+  "end_counts": {
+    "reference_end": 9
+  },
+  "source": "9d70d45501b82ddf0a2d715c05e1d2f3db271979",
+  "source_tree_sha256": "64da8fb76fc39458d4bc3cdcd04c7552d85d073d35b6aa5b3a5d09b756aec122",
+  "runtime": {
+    "python": "3.11.15",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "mujoco": "3.11.0",
+    "mujoco-warp": "3.11.0",
+    "warp-lang": "1.14.0",
+    "mjlab": "1.6.0",
+    "numpy": "2.4.2"
+  },
+  "native_completion_rate": 1.0,
+  "no_drop_completion_rate": 0.8888888888888888,
+  "mean_position_cm": 2.351055165122977,
+  "drop_vertical_threshold_m": 0.08,
+  "reference_signature": "a6c40b009d7a23993c3d89330aacf86c87f934bccf8a0c869ea335c224ed5d5a"
+}

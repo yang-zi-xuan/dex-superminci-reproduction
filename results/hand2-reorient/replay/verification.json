@@ -1,0 +1,23 @@
+{
+  "sha256": {
+    "paired.mp4": "96b12417bb4476c78d52d8514cddd15fac44387cc59f128d5f13143daa8df550",
+    "poster.png": "9c5613abba5735b54bba220d83167c48ab06242d4efb2211d65b4377f3c54946",
+    "selection.json": "3c322b238e496ec64a62ae69dcc4255840fb85d1b8595b30d1b7417f62864da0"
+  },
+  "remote_full_decode": {
+    "decoded_frames": 251,
+    "fps": 25.0,
+    "size": [
+      1040,
+      464
+    ]
+  },
+  "local_full_decode": {
+    "frames": 251,
+    "fps": 25.0,
+    "size": [
+      1040,
+      464
+    ]
+  }
+}

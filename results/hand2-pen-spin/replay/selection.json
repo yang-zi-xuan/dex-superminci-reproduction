@@ -1,0 +1,46 @@
+{
+  "task": "hand2-pen-spin",
+  "case_id": 4,
+  "case_name": "03_continuous_multi_axis/clip_005",
+  "selection": "lowest full-clip shaft error among retrained drop-free completions",
+  "native_control_hz": 50,
+  "simulated_seconds": 20.18,
+  "retrained": {
+    "case_id": "4",
+    "case_name": "03_continuous_multi_axis/clip_005",
+    "start_sha256": "8953fdb9e33ab198eeb3109e19aa33bb8bd1aca7a28faabfe50d7613b8d21e08",
+    "steps": "1009",
+    "reason": "reference_end",
+    "first_drop_step": "0",
+    "goals": "0",
+    "angle_deg": "5.476187711457904",
+    "return_sum": "210.4465572759509",
+    "position_cm": "0.792641517502229",
+    "completed_without_drop": "1"
+  },
+  "official": {
+    "case_id": "4",
+    "case_name": "03_continuous_multi_axis/clip_005",
+    "start_sha256": "8953fdb9e33ab198eeb3109e19aa33bb8bd1aca7a28faabfe50d7613b8d21e08",
+    "steps": "1009",
+    "reason": "reference_end",
+    "first_drop_step": "0",
+    "goals": "0",
+    "angle_deg": "6.0574013180255415",
+    "return_sum": "207.8462953567505",
+    "position_cm": "0.8510220258748685",
+    "completed_without_drop": "1"
+  },
+  "checkpoints": {
+    "retrained": "bdd4656d51d4b70f3d97649a37ca204c21e9d66627bd6d72c31ca885dc63e113",
+    "official": "195dfd8aad944cd2c61e26fae7b899ce1c8a1a6db7231af127dc83084d5c8d7a"
+  },
+  "decoded": {
+    "decoded_frames": 506,
+    "fps": 25.0,
+    "size": [
+      1040,
+      464
+    ]
+  }
+}

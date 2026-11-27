@@ -1,0 +1,15 @@
+{
+  "task": "hand2-reorient",
+  "seed": 42,
+  "iterations": 8000,
+  "sim_steps": 20545536,
+  "training_seconds": 37341.48645715497,
+  "process_seconds": 37349.29500981292,
+  "max_reserved_torch_mib": 4664.0,
+  "max_parameter_change": {
+    "actor": 0.4505045711994171,
+    "wm": 3.3725264072418213,
+    "critic": 6.11476469039917
+  },
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

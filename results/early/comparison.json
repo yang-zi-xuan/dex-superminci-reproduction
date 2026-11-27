@@ -1,0 +1,153 @@
+{
+  "paired_n": 64,
+  "tasks": {
+    "cube": {
+      "paired_start_states_equal": true,
+      "policies": {
+        "initial": {
+          "task": "cube",
+          "policy": "initial",
+          "checkpoint": {
+            "sha256": "ef2c918b1286c0357e50bf65dcdbde6b2714d8e9451fd508f52d51257df4b03d",
+            "iteration": 0,
+            "reload_equal": true,
+            "initial_batch_action_shape": [
+              64,
+              20
+            ]
+          },
+          "n": 64,
+          "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+          "case_count_by_end": {
+            "drop": 2,
+            "timeout": 62
+          },
+          "mean_steps": 486.375,
+          "mean_return": 34.38032978416231,
+          "mean_angle_deg": 124.19168525664932,
+          "drop_rate": 0.03125,
+          "control_hz": 50.0,
+          "record_case": 0,
+          "mean_goals": 0.0,
+          "success_rate": 0.0,
+          "success_threshold_rad": 0.2,
+          "success_hold_steps": 13
+        },
+        "trained": {
+          "task": "cube",
+          "policy": "trained",
+          "checkpoint": {
+            "sha256": "048bd3d0e156c95f5f484c60f1940e4572c6f4c544506ac9b20988684c9e5c26",
+            "iteration": 8000,
+            "reload_equal": true,
+            "initial_batch_action_shape": [
+              64,
+              20
+            ]
+          },
+          "n": 64,
+          "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+          "case_count_by_end": {
+            "drop": 7,
+            "timeout": 57
+          },
+          "mean_steps": 474.359375,
+          "mean_return": 175.99104641072108,
+          "mean_angle_deg": 61.90997199059533,
+          "drop_rate": 0.109375,
+          "control_hz": 50.0,
+          "record_case": 0,
+          "mean_goals": 1.796875,
+          "success_rate": 0.90625,
+          "success_threshold_rad": 0.2,
+          "success_hold_steps": 13
+        }
+      }
+    },
+    "pen": {
+      "paired_start_states_equal": true,
+      "policies": {
+        "zero": {
+          "task": "pen",
+          "policy": "zero",
+          "checkpoint": {
+            "sha256": null,
+            "iteration": null
+          },
+          "n": 64,
+          "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+          "case_count_by_end": {
+            "drop": 64
+          },
+          "mean_steps": 278.640625,
+          "mean_return": 17.839506021875422,
+          "mean_angle_deg": 61.96866025223539,
+          "drop_rate": 1.0,
+          "control_hz": 50.0,
+          "record_case": 0,
+          "mean_position_cm": 4.721948535083712,
+          "completion_rate": 0.0,
+          "mean_reference_fraction": 0.23146586422808468,
+          "drop_height_m": 0.08
+        },
+        "initial": {
+          "task": "pen",
+          "policy": "initial",
+          "checkpoint": {
+            "sha256": "ae14d12a69310ecddfbdc5d35e8f28c2f9a315275fcd6e8d9a080f29e95cb4b8",
+            "iteration": 0,
+            "reload_equal": true,
+            "initial_batch_action_shape": [
+              64,
+              20
+            ]
+          },
+          "n": 64,
+          "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+          "case_count_by_end": {
+            "drop": 64
+          },
+          "mean_steps": 286.0625,
+          "mean_return": 18.174387503386242,
+          "mean_angle_deg": 62.2025768736994,
+          "drop_rate": 1.0,
+          "control_hz": 50.0,
+          "record_case": 0,
+          "mean_position_cm": 4.757445075116302,
+          "completion_rate": 0.0,
+          "mean_reference_fraction": 0.23892522393725812,
+          "drop_height_m": 0.08
+        },
+        "trained": {
+          "task": "pen",
+          "policy": "trained",
+          "checkpoint": {
+            "sha256": "20267a31e2167903ee6a863936175e7ac1788fe615efc572f5b89f3a9fd0f8bc",
+            "iteration": 8000,
+            "reload_equal": true,
+            "initial_batch_action_shape": [
+              64,
+              20
+            ]
+          },
+          "n": 64,
+          "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+          "case_count_by_end": {
+            "drop": 63,
+            "reference_end": 1
+          },
+          "mean_steps": 181.40625,
+          "mean_return": 16.77734399392284,
+          "mean_angle_deg": 35.76686483905806,
+          "drop_rate": 0.984375,
+          "control_hz": 50.0,
+          "record_case": 0,
+          "mean_position_cm": 2.123445486547371,
+          "completion_rate": 0.015625,
+          "mean_reference_fraction": 0.13343802955932915,
+          "drop_height_m": 0.08
+        }
+      }
+    }
+  }
+}

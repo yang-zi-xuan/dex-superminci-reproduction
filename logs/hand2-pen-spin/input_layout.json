@@ -1,0 +1,56 @@
+{
+  "base_terms": {
+    "motion": 89,
+    "joint_pos": 20,
+    "joint_vel": 20,
+    "object_pose": 6,
+    "last_action": 20,
+    "link_pos": 63,
+    "joint_position_error": 20,
+    "link_position_error": 63
+  },
+  "current_terms": {},
+  "wm_history": 1,
+  "critic_history": 1,
+  "wm_input_dim": 298,
+  "critic_input_dim": 301,
+  "dynamics_input_dim": 278,
+  "dr_params": [],
+  "wm_extra_terms": {
+    "control_target": 20
+  },
+  "simulator_context": [
+    [
+      "friction_ratio",
+      1
+    ],
+    [
+      "object_mass_ratio",
+      1
+    ],
+    [
+      "kp_ratio",
+      1
+    ],
+    [
+      "kd_ratio",
+      1
+    ],
+    [
+      "joint_damping_ratio",
+      1
+    ],
+    [
+      "object_size_ratio",
+      1
+    ],
+    [
+      "actuator_kp_ratios",
+      20
+    ],
+    [
+      "actuator_kd_ratios",
+      20
+    ]
+  ]
+}

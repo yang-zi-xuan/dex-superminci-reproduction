@@ -1,0 +1,23 @@
+{
+  "task": "pen",
+  "policy": "zero",
+  "checkpoint": {
+    "sha256": null,
+    "iteration": null
+  },
+  "n": 64,
+  "case_file_sha256": "f2088a3b5e321741b8c8400123d65f7786f720777f122d056367108136c99426",
+  "case_count_by_end": {
+    "drop": 64
+  },
+  "mean_steps": 278.640625,
+  "mean_return": 17.839506021875422,
+  "mean_angle_deg": 61.96866025223539,
+  "drop_rate": 1.0,
+  "control_hz": 50.0,
+  "record_case": 0,
+  "mean_position_cm": 4.721948535083712,
+  "completion_rate": 0.0,
+  "mean_reference_fraction": 0.23146586422808468,
+  "drop_height_m": 0.08
+}

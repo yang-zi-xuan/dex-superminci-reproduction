@@ -1,0 +1,15 @@
+{
+  "task": "hand2-pen-spin",
+  "seed": 42,
+  "iterations": 8000,
+  "sim_steps": 41091072,
+  "training_seconds": 17539.046455661068,
+  "process_seconds": 17551.35553877498,
+  "max_reserved_torch_mib": 8560.0,
+  "max_parameter_change": {
+    "actor": 0.20629437267780304,
+    "wm": 2.607557773590088,
+    "critic": 5.753708839416504
+  },
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

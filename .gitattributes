@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.csv -text
+*.npy binary
+*.npz binary
+*.mp4 binary

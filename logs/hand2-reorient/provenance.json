@@ -1,0 +1,21 @@
+{
+  "task": "hand2-reorient",
+  "source_commit": "1fe2d744892debd05f6eb8034509cb5873f14ff1",
+  "official_sha256": "1a057c321872e6c73b62a92ee62f6f5d2c447fa2b7685d89e1129c348be61fdc",
+  "official_reference_signature": null,
+  "official_sim_steps": 20545536,
+  "smoke": false,
+  "target_iteration": 8000,
+  "python": "3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]",
+  "cuda_runtime": "12.8",
+  "dependencies": {
+    "torch": "2.10.0",
+    "mujoco": "3.11.0",
+    "mujoco-warp": "3.11.0",
+    "warp-lang": "1.14.0",
+    "mjlab": "1.6.0",
+    "numpy": "2.4.2",
+    "tensordict": "0.11.0",
+    "tensorboard": "2.20.0"
+  }
+}

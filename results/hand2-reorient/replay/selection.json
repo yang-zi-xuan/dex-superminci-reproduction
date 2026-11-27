@@ -1,0 +1,42 @@
+{
+  "task": "hand2-reorient",
+  "case_id": 0,
+  "case_name": "goal_sequence_00",
+  "selection": "pre-specified cube case 00",
+  "native_control_hz": 50,
+  "simulated_seconds": 10.0,
+  "retrained": {
+    "case_id": "0",
+    "case_name": "goal_sequence_00",
+    "start_sha256": "df4fb2f90ac4d3fcf580fd162c617695df65333e4e63ad18a87755eaf0513634",
+    "steps": "500",
+    "reason": "timeout",
+    "first_drop_step": "0",
+    "goals": "3",
+    "angle_deg": "65.02950172710419",
+    "return_sum": "308.1180881810142"
+  },
+  "official": {
+    "case_id": "0",
+    "case_name": "goal_sequence_00",
+    "start_sha256": "df4fb2f90ac4d3fcf580fd162c617695df65333e4e63ad18a87755eaf0513634",
+    "steps": "500",
+    "reason": "timeout",
+    "first_drop_step": "0",
+    "goals": "3",
+    "angle_deg": "52.084753089666364",
+    "return_sum": "296.9846712012077"
+  },
+  "checkpoints": {
+    "retrained": "3170f1570ed13c72511c0259ba6a20da976b459bbd6439c94712f576bb070347",
+    "official": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+  },
+  "decoded": {
+    "decoded_frames": 251,
+    "fps": 25.0,
+    "size": [
+      1040,
+      464
+    ]
+  }
+}

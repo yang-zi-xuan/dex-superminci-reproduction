@@ -1,0 +1,10 @@
+case_id,case_name,common_prefix_steps,official_steps,official_first_drop_step,official_reason,official_common_angle_deg,official_common_position_cm,official_success,retrained_steps,retrained_first_drop_step,retrained_reason,retrained_common_angle_deg,retrained_common_position_cm,retrained_success
+0,03_continuous_multi_axis/clip_001,1019,1019,0,reference_end,7.772075582299312,0.6287837045941724,1,1019,0,reference_end,6.777105166213961,0.8342302971564314,1
+1,03_continuous_multi_axis/clip_002,816,816,0,reference_end,7.702969656891975,0.758705586596739,1,816,0,reference_end,6.831680517570645,0.8972911700770697,1
+2,03_continuous_multi_axis/clip_003,1103,1103,0,reference_end,6.59706721306928,0.6775884088719853,1,1103,0,reference_end,5.725010516542472,1.0253279547959377,1
+3,03_continuous_multi_axis/clip_004,1241,1241,0,reference_end,6.071084315129867,0.8335919521484857,1,1241,0,reference_end,6.250015669627645,1.0645551939196976,1
+4,03_continuous_multi_axis/clip_005,1009,1009,0,reference_end,6.0574013180255415,0.8510220258748685,1,1009,0,reference_end,5.476187711457904,0.792641517502229,1
+5,03_continuous_multi_axis/clip_006,1022,1022,0,reference_end,7.422167927260035,0.7434477137434506,1,1022,0,reference_end,6.865040525444099,0.9262449033995781,1
+6,03_continuous_multi_axis/clip_007,554,1065,554,reference_end,9.091406749474013,1.0679910606318002,0,1065,0,reference_end,8.548954430147198,1.170373155294988,1
+7,03_continuous_multi_axis/clip_008,818,1045,0,reference_end,8.976968246450634,1.0985088590487,1,1045,818,reference_end,12.750671573475113,1.3487119865683443,0
+8,03_continuous_multi_axis/clip_009,1039,1039,0,reference_end,8.401684696376467,1.2560958029904885,1,1039,0,reference_end,8.788125523166144,1.2358936393943627,1

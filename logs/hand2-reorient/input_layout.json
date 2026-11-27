@@ -1,0 +1,51 @@
+{
+  "base_terms": {
+    "joint_angles": 20,
+    "qpos_error": 20,
+    "cube_pos_in_tag": 3,
+    "cube_ori_error": 6,
+    "action_history": 20,
+    "true_joint_pos": 20,
+    "true_joint_vel": 20,
+    "fingertip_positions": 15
+  },
+  "current_terms": {
+    "cube_pos_in_tag_clean": 3,
+    "cube_ori_error_clean": 6,
+    "cube_linvel": 3,
+    "cube_angvel": 3,
+    "pert_dir": 3,
+    "pert_velocity": 6,
+    "state_progress": 4,
+    "cage_counter": 1,
+    "dr_params": 3,
+    "palm_rot_6d": 6
+  },
+  "wm_history": 1,
+  "critic_history": 1,
+  "wm_input_dim": 193,
+  "critic_input_dim": 268,
+  "dynamics_input_dim": 173,
+  "dr_params": [
+    "object_mass_ratio",
+    "joint_damping_ratio",
+    "object_size_ratio"
+  ],
+  "wm_extra_terms": {
+    "control_target": 20
+  },
+  "simulator_context": [
+    [
+      "geom_friction",
+      66
+    ],
+    [
+      "actuator_kp_ratios",
+      20
+    ],
+    [
+      "actuator_kd_ratios",
+      20
+    ]
+  ]
+}

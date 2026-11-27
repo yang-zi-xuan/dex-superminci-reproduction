@@ -1,0 +1,318 @@
+{
+  "src/dex_supermimic/rl/dex_supermimic/networks.py": {
+    "sha256": "41abb1bd03b573474be221182bb3df86dca1e28c845d06e7c83ad0c52db234a4",
+    "insertions": [
+      {
+        "before_line": 10,
+        "comments": [
+          "# [coursework-zh] 世界模型以物理状态、仿真参数、外部扰动和实际执行的关节位置目标为条件，预测下一拍。"
+        ]
+      },
+      {
+        "before_line": 20,
+        "comments": [
+          "        # [coursework-zh] 额外 20 维是经过位置控制处理的目标 u。它与 Actor 产生的归一化动作 a 对应不同接口。"
+        ]
+      },
+      {
+        "before_line": 22,
+        "comments": [
+          "        # [coursework-zh] 三个 2048 维隐藏层使用归一化与 SiLU，输出包含状态增量和未经 sigmoid 的接触分数。"
+        ]
+      },
+      {
+        "before_line": 56,
+        "comments": [
+          "        # [coursework-zh] d1 有 52 维。恢复其物理单位后积分得到后继状态，接触分数用于接触监督与解析奖励。"
+        ]
+      },
+      {
+        "before_line": 64,
+        "comments": [
+          "# [coursework-zh] 独立的失败预测网络读取物理状态与任务特征，输出一个表示本步物理终止的 logit。"
+        ]
+      },
+      {
+        "before_line": 85,
+        "comments": [
+          "# [coursework-zh] 策略读取数值观测，由全连接网络和 tanh 产生 20 个归一化动作分量，每个分量对应一个关节。"
+        ]
+      },
+      {
+        "before_line": 89,
+        "comments": [
+          "        # [coursework-zh] 观测先经 RunningNorm 标准化。网络前向只有当前传入的观测向量，帧历史由任务控制器整理。"
+        ]
+      },
+      {
+        "before_line": 97,
+        "comments": [
+          "# [coursework-zh] 价值网络读取训练端可用的状态和任务特征，输出从当前状态继续执行当前策略的折扣回报估计。"
+        ]
+      }
+    ]
+  },
+  "src/dex_supermimic/rl/dex_supermimic/pen.py": {
+    "sha256": "4f3fb9eda5e451dd4b285740289ebea2db895ff68c7efb2c7e146a956d0cc532",
+    "insertions": [
+      {
+        "before_line": 81,
+        "comments": [
+          "    # [coursework-zh] Actor 输出的 20 维动作用作参考关节角的残差。先缩放并平滑，再叠加参考并补偿编码器偏置。"
+        ]
+      },
+      {
+        "before_line": 86,
+        "comments": [
+          "        # [coursework-zh] 若配置启用执行目标冻结，保留指定关节上一拍的执行目标，模拟短时控制中断。"
+        ]
+      },
+      {
+        "before_line": 111,
+        "comments": [
+          "    # [coursework-zh] 依据参考片段边界与任务时钟读取同一帧的参考关节角、笔位姿与手部关键点。"
+        ]
+      },
+      {
+        "before_line": 116,
+        "comments": [
+          "    # [coursework-zh] 在局部长轴两个方向上从笔心取端点。两点位置构成 6 维的笔轴几何表示。"
+        ]
+      },
+      {
+        "before_line": 127,
+        "comments": [
+          "    # [coursework-zh] 按每个环境的执行器参数、关节误差和速度估算位置控制力矩，并施加实际力矩限位。"
+        ]
+      },
+      {
+        "before_line": 135,
+        "comments": [
+          "    # [coursework-zh] 将预测笔心、笔轴和手部关键点与参考比较，同时约束动作变化、力矩用量和自碰撞。"
+        ]
+      },
+      {
+        "before_line": 158,
+        "comments": [
+          "    # [coursework-zh] 把笔心位置和笔轴方向超出训练阈值的程度转换为软终止权，供想象回报使用。"
+        ]
+      },
+      {
+        "before_line": 166,
+        "comments": [
+          "    # [coursework-zh] 89 维参考为关节角 20、笔轴两端点 6、手部关键点 63。拼接现场反馈后 Actor 共接收 155 维。"
+        ]
+      },
+      {
+        "before_line": 174,
+        "comments": [
+          "    # [coursework-zh] 启用相机模型时，用带偏差、延迟和暂时丢帧的端点坐标替代理想观测，并模拟关节传感噪声。"
+        ]
+      },
+      {
+        "before_line": 206,
+        "comments": [
+          "    # [coursework-zh] 转笔使用单个完整观测帧，读取最近一帧作为策略网络的输入。"
+        ]
+      },
+      {
+        "before_line": 415,
+        "comments": [
+          "    # [coursework-zh] Critic 用洁净转笔观测，额外接收手部关键点与关节、关键点的跟踪误差，供训练时估计价值。"
+        ]
+      }
+    ]
+  },
+  "src/dex_supermimic/rl/dex_supermimic/runner.py": {
+    "sha256": "cdc65adca48e75d201e90e41b21e6edbd7c0adc93db1baaf29caa41fbd81a262",
+    "insertions": [
+      {
+        "before_line": 329,
+        "comments": [
+          "    # [coursework-zh] 在 MuJoCo Warp 中执行带探索噪声的 Actor 动作，记录真实物理转移，为世界模型提供监督。"
+        ]
+      },
+      {
+        "before_line": 343,
+        "comments": [
+          "            # [coursework-zh] 探索噪声只为扩大物理采样的动作覆盖范围。策略在想象展开时直接输出动作。"
+        ]
+      },
+      {
+        "before_line": 348,
+        "comments": [
+          "            # [coursework-zh] 回报快照记录物理步之后、外部扰动之前的状态。当前读取的状态还用于分离扰动增量。"
+        ]
+      },
+      {
+        "before_line": 397,
+        "comments": [
+          "            # [coursework-zh] 回放同时区分回合结束与物理终止。时间上限可触发环境重置，但不会成为失败头的正标签。"
+        ]
+      },
+      {
+        "before_line": 462,
+        "comments": [
+          "    # [coursework-zh] 正式复现采用 8 步回放窗口。窗口首帧来自物理仿真，后续状态由世界模型自回归预测。"
+        ]
+      },
+      {
+        "before_line": 489,
+        "comments": [
+          "            # [coursework-zh] 固定使用回放记录的执行目标 u 推进状态。这里的动作序列已经在环境中执行并随转移入库。"
+        ]
+      },
+      {
+        "before_line": 490,
+        "comments": [
+          "            # [coursework-zh] 监督标签是物理仿真后继状态。分组尺度经运行标准差和下限控制，降低量纲差异对损失的影响。"
+        ]
+      },
+      {
+        "before_line": 491,
+        "comments": [
+          "            # [coursework-zh] 以仿真接触状态为二元标签。任务即时奖励随后由解析函数计算，动力学网络不回归标量奖励。"
+        ]
+      },
+      {
+        "before_line": 534,
+        "comments": [
+          "            # [coursework-zh] 下一步从预测状态出发，另加回放记录的外部扰动，从而让多步损失约束自回归误差。"
+        ]
+      },
+      {
+        "before_line": 535,
+        "comments": [
+          "        # [coursework-zh] 掩码排除无效转移及回合结束后的跨界样本。仅使用有效步累计监督损失。"
+        ]
+      },
+      {
+        "before_line": 543,
+        "comments": [
+          "        # [coursework-zh] 失败头同时看到真实与预测状态特征。预测输入断开计算图，分类损失只更新失败头。"
+        ]
+      },
+      {
+        "before_line": 548,
+        "comments": [
+          "        # [coursework-zh] 监督标签为仿真器的硬终止信号。按有效掩码和重要性权重累计交叉熵。"
+        ]
+      },
+      {
+        "before_line": 640,
+        "comments": [
+          "    # [coursework-zh] 训练 Actor 与 Critic 时，从回放初态重新生成动作并向前想象。正式复现每段想象长度为 32 步。"
+        ]
+      },
+      {
+        "before_line": 650,
+        "comments": [
+          "        # [coursework-zh] 固定世界模型、失败头和 Critic 的参数。自动微分仍计算这些网络相对于其输入的导数。"
+        ]
+      },
+      {
+        "before_line": 673,
+        "comments": [
+          "                # [coursework-zh] 当前 Actor 读取由想象状态更新的观测，生成新的 20 维动作。动作进入任务的位置控制器。"
+        ]
+      },
+      {
+        "before_line": 690,
+        "comments": [
+          "                # [coursework-zh] 利用模型预测状态、接触概率和解析力矩计算即时任务奖励。该奖励参与 Actor 的反向传播。"
+        ]
+      },
+      {
+        "before_line": 710,
+        "comments": [
+          "                # [coursework-zh] 失败头完成预热后，其预测风险与任务规则给出的软终止共同决定继续权。"
+        ]
+      },
+      {
+        "before_line": 717,
+        "comments": [
+          "                # [coursework-zh] 本步奖励乘时间折扣与到达本步的继续权，更新后的继续权用于后续回报。"
+        ]
+      },
+      {
+        "before_line": 744,
+        "comments": [
+          "                # [coursework-zh] 预测状态重新组成下一步策略观测。动作改变未来状态，也会通过未来观测影响后续动作。"
+        ]
+      },
+      {
+        "before_line": 748,
+        "comments": [
+          "            # [coursework-zh] 预测窗口末端由 Critic 提供剩余回报估计，末端价值的梯度沿想象轨迹回到策略参数。"
+        ]
+      },
+      {
+        "before_line": 750,
+        "comments": [
+          "            # [coursework-zh] 最小化负回报。自动微分沿世界模型、奖励与终止规则及末端价值的计算图更新 Actor。"
+        ]
+      },
+      {
+        "before_line": 754,
+        "comments": [
+          "        # [coursework-zh] 训练 Critic 使用同一批想象状态、奖励及继续权，并将这些输入从策略计算图中分离。"
+        ]
+      },
+      {
+        "before_line": 760,
+        "comments": [
+          "            # [coursework-zh] 从末端价值开始倒推 λ 回报。每个目标混合下一步价值和更长回报，目标整体停止梯度。"
+        ]
+      },
+      {
+        "before_line": 774,
+        "comments": [
+          "                # [coursework-zh] 用固定 λ 回报监督 Critic 的标量输出。这里只更新价值网络。"
+        ]
+      },
+      {
+        "before_line": 783,
+        "comments": [
+          "    # [coursework-zh] 交替进行环境采样与世界模型拟合。前 500 轮不更新 Actor 和 Critic，随后加入想象更新。"
+        ]
+      }
+    ]
+  },
+  "src/dex_supermimic/rl/dex_supermimic/state.py": {
+    "sha256": "0e986cd3f33fc95fb47f9c30af91aff3526ceb25b19e983ca92affa7b72bdc13",
+    "insertions": [
+      {
+        "before_line": 6,
+        "comments": [
+          "# [coursework-zh] 手部有 20 个受控关节。物理状态按关节角、关节速度、物体位置、旋转矩阵及线角速度拼接。",
+          "# [coursework-zh] 旋转矩阵在状态中占 9 维，而三维旋转增量只占 3 维，故完整状态为 58 维、增量为 52 维。"
+        ]
+      },
+      {
+        "before_line": 20,
+        "comments": [
+          "# [coursework-zh] 对欧氏量加增量。姿态用旋转矩阵乘上旋转向量的指数映射，使结果保持为合法旋转。"
+        ]
+      },
+      {
+        "before_line": 26,
+        "comments": [
+          "# [coursework-zh] 把状态差转成动力学预测的坐标。姿态差用相对旋转的对数映射表示。"
+        ]
+      },
+      {
+        "before_line": 42,
+        "comments": [
+          "# [coursework-zh] 方块位置控制将 20 维动作缩放并加在默认关节姿态上，然后限位、平滑及补偿编码器偏置。",
+          "# [coursework-zh] 返回平滑控制目标和扣除偏置后实际用于物理推进的目标，两者用于各自对应的模型和奖励接口。"
+        ]
+      },
+      {
+        "before_line": 51,
+        "comments": [
+          "# [coursework-zh] 任务记忆保存动作历史、位置目标历史与姿态命令计时，供构造下步的观测、奖励和命令。"
+        ]
+      }
+    ]
+  }
+}
