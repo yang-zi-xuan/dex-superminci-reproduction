@@ -57,7 +57,3 @@ bash runtime/experiment.sh
 - 灵巧手实现来自 CumulusAlpha 的 Dex-SuperMimic。方块使用 [pretrained-wuji-v1](https://github.com/CumulusAlpha/Dex-Supermimic/releases/tag/pretrained-wuji-v1)；训练源码与相关资产保留各自的许可及署名，课程改动以中文注释标记。
 - 转笔使用 [pretrained-wuji-v2](https://github.com/CumulusAlpha/Dex-Supermimic/releases/tag/pretrained-wuji-v2) 和 [Wuji 官方动作发布包](https://github.com/wuji-technology/wuji-mjlab/releases/tag/v2026.10.22)。准备脚本从上游取得固定内容并合入本项目注释。
 - 本课程实验完成发布配置核对、两个策略的独立训练、逐回合配对评估、视频生成与误差分析。发布出处及参考指纹在 [audit/](audit/) 中记录。
-
-## 许可证
-
-本项目的原创复现脚本、文档与中文注释采用 [MIT License](LICENSE)。Dex-SuperMimic v1 源码及随附资产继续适用其[上游许可证](source/1fe2d744/LICENSE)和各组件的许可声明。准备脚本获取的 Dex-SuperMimic v2 源码及 Wuji 参考资产适用上游发布条款。
