@@ -1,8 +1,17 @@
 # Wuji Hand 2 灵巧手底层控制复现
 
-本仓库是《基于 SuperMimic 的灵巧手底层控制》的课程实验材料。使用同一只固定腕 Wuji Hand 2 右手，在 MuJoCo Warp 中分别从随机初始化训练方块定向与参考转笔策略。控制频率为 50 Hz，每项执行 8,000 轮。
+## 实验视频
 
-## 视频与结果
+左侧为自训权重，右侧为官方发布权重。点击预览可打开完整视频。
+
+| 掌内方块定向 | 参考转笔 |
+|:---:|:---:|
+| [![方块定向自训和官方对照动图](videos/hand2-reorient-preview.gif)](videos/hand2-reorient.mp4) | [![转笔自训和官方对照动图](videos/hand2-pen-spin-preview.gif)](videos/hand2-pen-spin.mp4) |
+| [完整视频 · 10 秒](videos/hand2-reorient.mp4) | [完整视频 · 20.18 秒](videos/hand2-pen-spin.mp4) |
+
+## 评估结果
+
+本仓库是《基于 SuperMimic 的灵巧手底层控制》的课程实验材料。使用同一只固定腕 Wuji Hand 2 右手，在 MuJoCo Warp 中分别从随机初始化训练方块定向与参考转笔策略。控制频率为 50 Hz，每项执行 8,000 轮。
 
 | 任务 | 自训权重 | 官方发布权重 | 回放 |
 |---|---:|---:|---|
